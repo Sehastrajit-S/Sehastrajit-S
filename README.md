@@ -1,8 +1,10 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-hero.svg" width="100%" alt="Sehastrajit Selvachandran, AI and machine learning engineer"/>
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=60&duration=6000&pause=2000&color=2563EB&center=true&vCenter=true&width=1000&lines=AI+Engineer;ML+Engineer;AI+Systems+Architect;Software+Engineer"/>
-
-</div>
+<p align="center">
+  <img src="./assets/profile-about.svg" width="100%" alt="Building AI systems from model to production"/>
+</p>
 
 ## Tech Stack
 
@@ -11,23 +13,13 @@
 </p>
 
 
-## Open Source Contributions
-
-|  | Project | Contribution |
-|:---:|---|---|
-| [<img src="https://github.com/cohere-ai.png" width="48" height="48" alt="Cohere"/>](https://github.com/cohere-ai/cohere-python/pull/811) | [cohere-python](https://github.com/cohere-ai/cohere-python/pull/811) | Fixed `merge_embed_responses` silently dropping embedding types absent from the first batch |
-| [<img src="https://github.com/google.png" width="48" height="48" alt="Google"/>](https://github.com/google/adk-python/pull/7149) | [adk-python](https://github.com/google/adk-python/pull/7149) | Guarded `set_model_response` as a reserved MCP tool name to stop it shadowing the built-in tool |
-| [<img src="https://github.com/NVIDIA.png" width="48" height="48" alt="NVIDIA"/>](https://github.com/NVIDIA/NemoClaw/pull/11962) | [NemoClaw](https://github.com/NVIDIA/NemoClaw/pull/11962) | Fixed CLI status output reporting another sandbox's inference config instead of its own |
-
----
-
 <div align="center">
 
-## My Stats
+## Contribution Activity
 
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=Sehastrajit-S&theme=tokyonight&hide_border=true"/>
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
 
-<br/><br/>
+<br/>
 
 
 ### Building AI systems from model to production.

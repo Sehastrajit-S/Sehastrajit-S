@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="488" viewBox="0 0 1200 488" role="img" aria-labelledby="title desc">
+  <title id="title">Who I am — Sehastrajit Selvachandran</title>
+  <desc id="desc">A black gridded profile section with Sehastrajit's photo and details about his work, studies, publications, and location.</desc>
+  <defs><clipPath id="portrait"><rect x="226" y="186" width="180" height="180"/></clipPath></defs>
+  <rect width="1200" height="488" fill="#050505"/>
+  <path d="M0 8h1200M0 80h1200M0 152h1200M0 224h1200M0 296h1200M0 368h1200M0 440h1200M0 0v488M72 0v488M144 0v488M216 0v488M288 0v488M360 0v488M432 0v488M504 0v488M576 0v488M648 0v488M720 0v488M792 0v488M864 0v488M936 0v488M1008 0v488M1080 0v488M1152 0v488" fill="none" stroke="#fff" stroke-opacity=".09"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+    <text x="234" y="39" font-size="14" letter-spacing="4" fill="#d4d4d8">01 / ABOUT</text>
+    <path d="M226 8h90v48h-90z" fill="none" stroke="#555"/>
+    <path d="M226 56h590M226 140h590M226 56v84M452 56v84M816 56v84" fill="none" stroke="#555" stroke-width=".7"/>
+    <text x="242" y="105" font-size="42" font-weight="700" letter-spacing="-1">Who I am</text>
+    <text x="468" y="84" font-size="15" fill="#d4d4d8">AI/ML engineer building LLM systems, computer vision</text>
+    <text x="468" y="105" font-size="15" fill="#d4d4d8">pipelines, and the infrastructure that serves them.</text>
+    <image href="data:image/jpeg;base64,__PHOTO__" x="226" y="186" width="180" height="180" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+    <path d="M406 186h542M406 276h542M406 366h498M550 186v180M730 186v90M778 276v90M904 276v90" fill="none" stroke="#555" stroke-width=".7"/>
+    <g font-size="11" letter-spacing="3" fill="#a1a1aa">
+      <text x="418" y="205">ROLE</text><text x="562" y="205">STUDYING</text><text x="742" y="205">ALUMNUS</text>
+      <text x="418" y="295">PUBLISHED</text><text x="742" y="295">BUILDING</text><text x="790" y="295">BASED IN</text>
+    </g>
+    <g font-size="15" font-weight="700">
+      <text x="418" y="228">AI/ML Engineer</text>
+      <text x="562" y="228">M.S. Computer Science · ASU</text>
+      <text x="742" y="228">Vellore Institute of Technology</text>
+      <text x="418" y="318">4 peer-reviewed papers</text>
+      <text x="742" y="318">Open-source AI tools</text>
+      <text x="790" y="318">United States</text>
+    </g>
+  </g>
+</svg>
