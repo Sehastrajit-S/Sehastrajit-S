@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;weight=700&amp;size=24&amp;duration=2600&amp;pause=900&amp;color=111111&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=48&amp;lines=AI+Engineer;ML+Engineer;AI+Systems+Architect;Software+Engineer" alt="AI Engineer, ML Engineer, AI Systems Architect, Software Engineer"/>
+</p>
+
+<p align="center">
   <img src="./assets/profile-about.svg" width="100%" alt="Building AI systems from model to production"/>
 </p>
 
