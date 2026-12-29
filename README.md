@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="Sehastrajit Selvachandran, AI and machine learning engineer"/>
+  <img src="./assets/profile-hero.gif" width="100%" alt="Animated grid hero introducing Sehastrajit as an AI and machine learning engineer"/>
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/profile-about.svg" width="100%" alt="Building AI systems from model to production"/>
+  <img src="./assets/profile-about.gif" width="100%" alt="Animated grid section with Sehastrajit's photo and profile details"/>
 </p>
 
 ## Tech Stack
