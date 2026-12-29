@@ -1,14 +1,4 @@
-<p align="center">
-  <img src="./assets/profile-hero.gif" width="100%" alt="Animated grid hero introducing Sehastrajit as an AI and machine learning engineer"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&amp;weight=700&amp;size=24&amp;duration=2600&amp;pause=900&amp;color=111111&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=48&amp;lines=AI+Engineer;ML+Engineer;AI+Systems+Architect;Software+Engineer" alt="AI Engineer, ML Engineer, AI Systems Architect, Software Engineer"/>
-</p>
-
-<p align="center">
-  <img src="./assets/profile-about.gif" width="100%" alt="Animated grid section with Sehastrajit's photo and profile details"/>
-</p>
+<p align="center"><img src="./assets/profile-intro.gif" width="100%" alt="Animated hero and about sections introducing Sehastrajit and his profile"/></p>
 
 ## Tech Stack
 
